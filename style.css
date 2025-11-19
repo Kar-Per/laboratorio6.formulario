@@ -1,0 +1,11 @@
+body{ 
+    background-color: rgb(182, 141, 91);
+    width:50% ;
+    margin: 25%;
+    margin-block-start: 2%;
+    text-align: center;
+}
+label{
+    display: block;
+}
+fieldset{ border: 2px solid black;}
